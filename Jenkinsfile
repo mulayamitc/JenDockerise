@@ -7,14 +7,14 @@ checkout scm
 }
 }
 stage('Check Docker') {
-steps {
-bat 'docker --version'
-}
+ steps {
+        bat '"C:\\Users\\Mulayam Singh\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin\\docker.exe" --version'
+    }
 }
 stage('Build Image') {
 steps {
-bat 'docker build -t hello-web:${BUILD_NUMBER} .'
-}
+        bat '"C:\\Users\\Mulayam Singh\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin\\docker.exe" build -t hello-web:%BUILD_NUMBER% .'
+    }
 }
 stage('List Image') {
 steps {
