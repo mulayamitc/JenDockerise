@@ -8,17 +8,17 @@ checkout scm
 }
 stage('Check Docker') {
 steps {
-sh 'docker --version'
+bat 'docker --version'
 }
 }
 stage('Build Image') {
 steps {
-sh 'docker build -t hello-web:${BUILD_NUMBER} .'
+bat 'docker build -t hello-web:${BUILD_NUMBER} .'
 }
 }
 stage('List Image') {
 steps {
-sh 'docker images hello-web'
+bat 'docker images hello-web'
 }
 }
 }
