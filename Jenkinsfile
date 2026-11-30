@@ -18,8 +18,8 @@ steps {
 }
 stage('List Image') {
 steps {
-bat 'docker images hello-web'
-}
+        bat '"C:\\Users\\Mulayam Singh\\AppData\\Local\\Programs\\DockerDesktop\\resources\\bin\\docker.exe" images hello-web'
+    }
 }
 }
 post {
