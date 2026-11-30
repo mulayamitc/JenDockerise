@@ -1,33 +1,11 @@
-pipeline {
-agent any
-stages {
-stage('Checkout') {
-steps {
-checkout scm
-}
-}
-stage('Check Docker') {
-steps {
-sh 'docker --version'
-}
-}
-stage('Build Image') {
-steps {
-sh 'docker build -t hello-web:${BUILD_NUMBER} .'
-}
-}
-stage('List Image') {
-steps {
-sh 'docker images hello-web'
-}
-}
-}
-post {
-success {
-echo 'Docker image built successfully.'
-}
-failure {
-echo 'Pipeline failed. Check the stage logs.'
-}
-}
+pipeline{
+    agent any
+    stages{
+        stage('Check'){
+            steps{
+                echo 'My name is mulayam Singh'
+                bat 'java --version'
+            }
+        }
+    }
 }
